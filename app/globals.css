@@ -7,22 +7,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-sans);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+  --font-mono: ui-monospace, monospace;
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -35,8 +22,6 @@
   --color-secondary: var(--secondary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
   --radius-sm: calc(var(--radius) * 0.6);
@@ -49,72 +34,24 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  /* Warm, cream-forward palette */
+  --background: oklch(0.99 0.006 80);
+  --foreground: oklch(0.2 0.012 60);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --card-foreground: oklch(0.2 0.012 60);
+  --primary: oklch(0.35 0.05 40);
+  --primary-foreground: oklch(0.99 0.006 80);
+  --secondary: oklch(0.96 0.012 70);
+  --secondary-foreground: oklch(0.35 0.05 40);
+  --muted: oklch(0.96 0.01 70);
+  --muted-foreground: oklch(0.55 0.02 60);
+  --accent: oklch(0.93 0.03 50);
+  --accent-foreground: oklch(0.3 0.04 40);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --border: oklch(0.91 0.015 70);
+  --input: oklch(0.94 0.012 70);
+  --ring: oklch(0.6 0.04 50);
+  --radius: 0.875rem;
 }
 
 @layer base {
@@ -124,7 +61,150 @@
   body {
     @apply bg-background text-foreground;
   }
-  html {
-    @apply font-sans;
+}
+
+/* Serif heading utility */
+.font-serif {
+  font-family: var(--font-playfair), "Georgia", serif;
+}
+
+/* Soft fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
   }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.7s ease-out forwards;
+}
+
+.animate-fade-in-up-delay-1 {
+  animation: fadeInUp 0.7s ease-out 0.15s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-up-delay-2 {
+  animation: fadeInUp 0.7s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-up-delay-3 {
+  animation: fadeInUp 0.7s ease-out 0.45s forwards;
+  opacity: 0;
+}
+
+/* Gentle breathing pulse for generating steps */
+@keyframes gentlePulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentlePulse 2.4s ease-in-out infinite;
+}
+
+/* Shimmer for loading states */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    oklch(0.93 0.03 50 / 0.4) 25%,
+    oklch(0.97 0.02 60 / 0.9) 50%,
+    oklch(0.93 0.03 50 / 0.4) 75%
+  );
+  background-size: 200% auto;
+  animation: shimmer 2s linear infinite;
+}
+
+/* ── Journal / window animations ───────────────────────────────────────── */
+
+/* Mist wisps scatter outward */
+@keyframes mistScatter0 { 0%{opacity:.95;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(-55%,-45%) scale(1.6)} }
+@keyframes mistScatter1 { 0%{opacity:.90;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(60%,-50%) scale(1.5)} }
+@keyframes mistScatter2 { 0%{opacity:.85;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(-60%,55%) scale(1.7)} }
+@keyframes mistScatter3 { 0%{opacity:.90;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(55%,50%) scale(1.5)} }
+@keyframes mistScatter4 { 0%{opacity:.80;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(0,-70%) scale(1.4)} }
+@keyframes mistScatter5 { 0%{opacity:.80;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(0,70%) scale(1.4)} }
+@keyframes mistScatter6 { 0%{opacity:.70;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(-80%,0) scale(1.3)} }
+@keyframes mistScatter7 { 0%{opacity:.70;transform:translate(0,0) scale(1)} 100%{opacity:0;transform:translate(80%,0) scale(1.3)} }
+
+/* Window gaze — subtle scene pulse before opening */
+@keyframes gazeBreath {
+  0%,100% { transform: scale(1); filter: brightness(1); }
+  50%      { transform: scale(1.012); filter: brightness(1.08); }
+}
+
+/* Window pane swing open */
+@keyframes paneOpenLeft  { from { transform: perspective(900px) rotateY(0deg); } to { transform: perspective(900px) rotateY(-110deg); } }
+@keyframes paneOpenRight { from { transform: perspective(900px) rotateY(0deg); } to { transform: perspective(900px) rotateY(110deg); } }
+
+/* Light burst when window opens */
+@keyframes lightBurst {
+  0%   { opacity: 0; }
+  15%  { opacity: 0.35; }
+  100% { opacity: 0; }
+}
+
+/* Gaze narrative float in */
+@keyframes gazeNarrativeIn {
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Ambient living-light drift */
+@keyframes drift1 {
+  0%,100% { transform: translate(0px, 0px) scale(1); }
+  33%     { transform: translate(40px,-30px) scale(1.08); }
+  66%     { transform: translate(-25px,35px) scale(0.94); }
+}
+@keyframes drift2 {
+  0%,100% { transform: translate(0px, 0px) scale(1); }
+  40%     { transform: translate(-50px,25px) scale(1.06); }
+  70%     { transform: translate(30px,-40px) scale(1.12); }
+}
+@keyframes drift3 {
+  0%,100% { transform: translate(0px, 0px) scale(1); }
+  50%     { transform: translate(25px,45px) scale(0.88); }
+}
+
+/* ── Homepage interactive effects ───────────────────────────────────────── */
+
+/* Paw print fades out after appearing */
+@keyframes pawFade {
+  0%   { opacity: 0.5; }
+  20%  { opacity: 0.42; }
+  100% { opacity: 0; }
+}
+
+/* Click ripple expands and fades */
+@keyframes rippleOut {
+  from { transform: scale(0.2); opacity: 1; }
+  to   { transform: scale(3.2); opacity: 0; }
+}
+
+/* Subtle general fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Ambient background hue drift */
+@keyframes ambientDrift {
+  0%,100% { background: radial-gradient(ellipse 80% 70% at 50% 55%, transparent 30%, oklch(0.96 0.018 70 / 0.55) 100%); }
+  33%     { background: radial-gradient(ellipse 80% 70% at 48% 52%, transparent 30%, oklch(0.95 0.022 55 / 0.50) 100%); }
+  66%     { background: radial-gradient(ellipse 80% 70% at 52% 58%, transparent 30%, oklch(0.96 0.015 80 / 0.52) 100%); }
 }
